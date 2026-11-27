@@ -27,9 +27,31 @@
 
 // Escreva o código do Bloco 1 abaixo:
 
+function calcularAreaTerreno(largura, comprimento) {
+   const area = (largura * comprimento);
+   return area;
+}
+
+const areTotal = calcularAreaTerreno(10, 25);
+console.log(areTotal);
 
 
 
+function ehNumeroPar(numero) {
+   const tipoNumero = numero % 2 === 0 ? "PAR" : "ÌMPAR";
+   return tipoNumero
+}
+
+const testeParImpar = ehNumeroPar(15);
+console.log(testeParImpar);
+
+
+function gerarBoasVindas(nome) {
+  let boasVindas = console.log(`Olá, ${nome}! Bem-vindo(a) ao SENAI.`);
+  return boasVindas
+}
+   let nome = gerarBoasVindas ("Larissa");
+   console.log(nome);
 
 /* ==========================================================================
    BLOCO 2: PARÂMETROS, ARGUMENTOS & VALORES PADRÃO (DEFAULT PARAMETERS)
@@ -55,8 +77,21 @@
 
 // Escreva o código do Bloco 2 abaixo:
 
+   // atividade 1
 
+   function calcularTotalComFrete (preco, frete = 15.00) {
+      return preco + (preco * frete);
+   }
+   const msgPagar = calcularTotalComFrete (10, 25);
+   console.log(msgPagar);
 
+   //atividade 2
+
+   function formatarMoeda (valor, simbolo = "R$") {
+      return [simbolo] [valor]
+   }
+   const moeda = formatarMoeda (20.00);
+   console.log(moeda)
 
 
 /* ==========================================================================

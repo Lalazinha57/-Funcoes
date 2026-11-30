@@ -27,6 +27,8 @@
 
 // Escreva o código do Bloco 1 abaixo:
 
+   //atividade 1.1
+
 function calcularAreaTerreno(largura, comprimento) {
    const area = (largura * comprimento);
    return area;
@@ -35,16 +37,17 @@ function calcularAreaTerreno(largura, comprimento) {
 const areTotal = calcularAreaTerreno(10, 25);
 console.log(areTotal);
 
-
+   //atividade 1.2
 
 function ehNumeroPar(numero) {
    const tipoNumero = numero % 2 === 0 ? "PAR" : "ÌMPAR";
    return tipoNumero
 }
 
-const testeParImpar = ehNumeroPar(15);
+const testeParImpar = ehNumeroPar(-10);
 console.log(testeParImpar);
 
+   //atividade 1.3
 
 function gerarBoasVindas(nome) {
   let boasVindas = console.log(`Olá, ${nome}! Bem-vindo(a) ao SENAI.`);
@@ -77,22 +80,29 @@ function gerarBoasVindas(nome) {
 
 // Escreva o código do Bloco 2 abaixo:
 
-   // atividade 1
+   // atividade 2.1
 
    function calcularTotalComFrete (preco, frete = 15.00) {
-      return preco + (preco * frete);
+      return preco +  frete;
    }
    const msgPagar = calcularTotalComFrete (10, 25);
    console.log(msgPagar);
 
-   //atividade 2
+   //atividade 2.2
 
    function formatarMoeda (valor, simbolo = "R$") {
-      return [simbolo] [valor]
+      return (`${simbolo} ${valor}`);
    }
    const moeda = formatarMoeda (20.00);
    console.log(moeda)
 
+   //atividade 2.3
+
+   function calcularMediaTrimestre (nota1, nota2, nota3 = 0) {
+      return (nota1 + nota2 + nota3) / 3
+   }
+   const resultadoCalculo = calcularMediaTrimestre (5, 2, 5)
+   console.log(resultadoCalculo)
 
 /* ==========================================================================
    BLOCO 3: EXPRESSÕES DE FUNÇÃO & FUNÇÕES ANÔNIMAS
@@ -112,8 +122,22 @@ function gerarBoasVindas(nome) {
 
 // Escreva o código do Bloco 3 abaixo:
 
+   //atividade 3.1
 
+const aplicarDesconto = function (valor, porcentagemDesconto) {
+   return valor - (valor * porcentagemDesconto / 100);
+}
+const resultadoFinal = aplicarDesconto (200, 15);
+console.log(resultadoFinal)
 
+   //atividade 3.2
+
+   const validarTamanhoSenha = function (senha = "") {
+   const resultadoSenha = senha.length >= 8;
+   return resultadoSenha;
+} 
+
+console.log(validarTamanhoSenha("senhaSegura2026"))
 
 
 /* ==========================================================================
@@ -137,4 +161,17 @@ function gerarBoasVindas(nome) {
 
 // Escreva o código do Bloco 4 abaixo:
 
+   //atividade 4.1
 
+const calcularDobro = (num) => num*2
+console.log (calcularDobro(10));
+
+   //atividade 4.2
+
+const minutosParaSegundos = (min) => min * 60
+console.log(minutosParaSegundos(5));
+
+   //atividade 4.3
+
+const saudacaoExpress = (nom) => `Olá, ${nom}! Bem-vindo(a).`
+console.log(saudacaoExpress("larissa"));
